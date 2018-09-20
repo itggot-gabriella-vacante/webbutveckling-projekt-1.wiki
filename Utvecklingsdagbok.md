@@ -8,3 +8,4 @@ Vad hade vi för problem?
 Vad ska vi göra nästa gång?
 * Repetera
 * Förhoppningsvis bestämma ett slutgiltigt gränssnitt.
+![Skiss](       webbutveckling-projekt-1/IMG_20180920_132359.jpg     )
