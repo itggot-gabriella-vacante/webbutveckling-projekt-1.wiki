@@ -1,3 +1,20 @@
+#### 4/10
+
+Vad gick bra?
+* Vi kom igång med gränssnittet
+* Vi bestämde ämne: Koifiskar
+
+Vad hade vi för problem?
+* Vi hade problem med Github eftersom vi hade glömt hur det fungerar
+
+Vad ska vi göra nästa gång?
+* Fortsätta arbeta med gränssnittet
+* Eventuellt förfina gränssnittet
+* Hitta lämpliga bilder
+* Skapa ytterligare en sida
+
+
+
 #### 20/9
 
 Vad gick bra?
