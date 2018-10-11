@@ -1,3 +1,21 @@
+#### 11/10
+Vad gick bra?
+* Vi fick gjort mycket som vi skulle få gjort
+* Vi förfinade gränssnittet en del
+
+Vad hade vi för problem?
+* Vi hade problem med gallery-sidan
+
+Vad ska vi göra nästa gång?
+* Fortsätta arbeta med gränssnittet
+* Eventuellt förfina gränssnittet
+* Hitta lämpliga bilder
+* Skapa ytterligare en sida
+* Skapa en hemknapp
+
+
+
+
 #### 4/10
 
 Vad gick bra?
