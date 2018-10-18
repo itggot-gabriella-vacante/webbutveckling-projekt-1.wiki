@@ -1,3 +1,16 @@
+#### 18/10
+Vad gick bra?
+* Vi hade tid att förfina gränssnittet
+* Vi lade till den sista sidan
+
+Vad hade vi för problem?
+* Finns fortfarande minimala problem
+
+Vad ska vi göra nästa gång?
+* Länka sista sidan
+* Fixa de små problemen
+
+
 #### 11/10
 Vad gick bra?
 * Vi fick gjort mycket som vi skulle få gjort
